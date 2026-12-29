@@ -87,8 +87,7 @@ const About = () => {
       <Head>
         <title>How I Work｜我的工作方式｜Jack Chen</title>
         <meta name="description" content="介紹我的工作方式：從釐清題目與成功指標出發，透過研究與工作坊收斂方向，再用敘事、原型與驗證把策略轉成可執行的產品決策與體驗落地" />
-        <link rel="canonical" href="https://taiyun.design/about" />
-        <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1" />
+        <link rel="canonical" href="https://ubechen.github.io/jack-chen-portfolio/about" />
       </Head>
       <Navigation />
       

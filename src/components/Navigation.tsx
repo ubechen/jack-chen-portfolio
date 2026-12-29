@@ -10,7 +10,7 @@ const Navigation = () => {
   const navigate = useNavigate();
   const location = useLocation();
   const isHomePage = location.pathname === "/";
-  const isAboutPage = location.pathname === "/about";
+  const isAboutPage = location.pathname.replace(/\/$/, "") === "/about";
   const isProjectPage = location.pathname.startsWith("/project/");
 
   const projectItems = [

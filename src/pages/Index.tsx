@@ -204,9 +204,9 @@ const Index = () => {
           property="og:description"
           content="把模糊變明確的 Product / UX 設計夥伴"
         />
-        <meta property="og:image" content="/images/og-index.png" />
+        <meta property="og:image" content="https://ubechen.github.io/jack-chen-portfolio/images/og-index.png" />
         <meta property="og:type" content="website" />
-        <link rel="canonical" href="https://jack-chen-portfolio.lovable.app/index-v2" />
+        <link rel="canonical" href="https://ubechen.github.io/jack-chen-portfolio/" />
       </Head>
       <Navigation />
 

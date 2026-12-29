@@ -87,7 +87,7 @@ const Projects = () => {
       <div 
         className="absolute -top-[20%] left-0 right-0 -bottom-[20%]"
         style={{
-          backgroundImage: 'url(/images/projects-bg.webp)',
+          backgroundImage: `url(${import.meta.env.BASE_URL}images/projects-bg.webp)`,
           backgroundSize: 'cover',
           backgroundPosition: 'center',
           filter: 'blur(2px)',

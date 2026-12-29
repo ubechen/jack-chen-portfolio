@@ -1,4 +1,4 @@
-name: Deploy to GitHub Pages
+name: Deploy portfolio archive
 
 on:
   push:
@@ -33,13 +33,13 @@ jobs:
       - name: Build SSG
         run: npm run build
         env:
-          CUSTOM_DOMAIN: "true"
+          GITHUB_PAGES: "true"
 
-      - name: Create 404.html for GitHub Pages
-        run: cp dist/index.html dist/404.html
+      - name: Prepare archive paths and verify noindex
+        run: node scripts/archive-pages.mjs
 
       - name: Setup Pages
-        uses: actions/configure-pages@v4
+        uses: actions/configure-pages@v5
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
